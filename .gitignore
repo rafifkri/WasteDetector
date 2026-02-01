@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs
+/data/
+/output/
+/detect/
+/result_yolo_train/
+/weights/
+
+# YOLO/Ultralytics runs
+/runs/
+
+# Models & exports
+*.pt
+*.pth
+*.ptl
+*.onnx
+*.engine
+*.tflite
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+# --- Core Deep Learning ---
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio
+ultralytics>=8.3.0
+
+# --- Data Processing & Analysis ---
+numpy>=1.21.0
+pandas>=1.3.0
+pillow>=9.0.0
+split-folders>=0.5.1
+tqdm>=4.64.0
+opencv-python>=4.8.0
+
+# --- Visualization & EDA ---
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# --- Evaluation & Metrics ---
+scikit-learn>=1.0.0
+
+# --- Deployment / Inference Utility (Optional) ---
+# onnx  # Jika mahu export YOLO ke ONNX
+# onnxruntime  # Jika mahu infer di ONNX runtime
+# opencv-python-headless # Jika mahu guna fungsi image processing tambahan

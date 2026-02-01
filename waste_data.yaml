@@ -1,0 +1,11 @@
+# Pastikan tiada jarak (space) di depan path, train, dan val
+path: ./data/yolo_dataset  # root directory dataset kau
+train: images/train        # path ke folder train (relatif kepada 'path')
+val: images/val            # path ke folder val (relatif kepada 'path')
+test: images/test          # path ke folder test (relatif kepada 'path')
+
+# Nama kelas
+names:
+  0: Anorganik
+  1: B3
+  2: Organik
